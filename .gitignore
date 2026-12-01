@@ -1,0 +1,16 @@
+# Runtime & scan outputs
+.runtime/
+runs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & temp files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
